@@ -1,0 +1,109 @@
+/* body {
+    background-color: #fff7f9; 
+  } */
+.header
+{
+  height: 70px;
+  position: relative;
+  background: #f79cb3; 
+}
+.headtxt1
+{
+    margin-left: 50px;
+    position: relative;
+    top: 15px;
+    color: white  ;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    /* margin-left: 40px; */
+    font-size: 35px;
+}
+.index
+{
+    color: white;
+    text-decoration: none;
+  font-family: 'Poppins', sans-serif;
+
+}
+.index:hover
+{
+    text-decoration: none;
+    color: #f86c6b;
+}
+.headtxt
+{
+    margin-left: 70px;
+    position: relative;
+    top: -15px;
+}
+.headhr
+{
+    width: 1420px;
+    margin-left: 50px;
+    margin-top: -10px;
+    border: none;
+    border-top: 1px solid #eac8d3;
+    /* margin: 1.5rem 0; */
+}
+
+.search
+{
+  width: 400px;  
+  height: 35px;
+  border: 1px solid #efb8c7;
+}
+#search
+{
+    position: relative;
+    top: -35px;
+    left: 840px;
+    border-radius: 5px;
+}
+
+#shop
+{
+  font-size: 28px;
+  top: -12px;
+  position: relative;
+  left: 1270px;
+  word-spacing: 20px;
+}
+
+.card{
+    margin-top: 10px;
+    margin-left: 30px;
+    width: 250px;
+    height: 350px;
+    background-color: #f6d1d9;
+    /* border-color: ; */
+    border-radius: 12px;
+    box-shadow: 10px;
+    float: left;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  }
+  .catimg
+  {
+    height: 260px;
+    border-radius: 12px 12px 0 0;
+  }
+.producttext
+{
+  margin-top: 5px;
+  font-family: 'Comic Sans MS', cursive;
+  color: #3e3e3e;
+  font-size: 20px;
+  text-align: center;
+}
+a.a{
+    color: black;
+}
+.a:hover
+{
+    color: black;
+}
+  .card:hover
+  {
+    transform: scale(1.03);
+    transition: transform 0.2s ease;
+  }

@@ -1,0 +1,138 @@
+.header
+{
+  height: 70px;
+  position: relative;
+  background: #f79cb3; 
+  margin-top: -24px;
+  width: 1536px;
+}
+.headtxt1
+{
+    margin-left: 50px;
+    position: relative;
+    top: 15px;
+    color: white  ;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    /* margin-left: 40px; */
+    font-size: 35px;
+}
+.index
+{
+    color: white;
+    text-decoration: none;
+}
+.index:hover
+{
+    text-decoration: none;
+    color: #f86c6b;
+}
+.search
+{
+  width: 400px;  
+  height: 35px;
+  border: 1px solid #efb8c7;
+}
+#search
+{
+    position: relative;
+    top: -45px;
+    left: 850px;
+    border-radius: 5px;
+}
+
+#shop
+{
+  font-size: 28px;
+  top: -23px;
+  position: relative;
+  left: 1280px;
+  word-spacing: 20px;
+  background: none;
+}
+.image{
+  float: left;
+    height: 500px;
+  width: 530px;
+}
+.image
+{
+  border: 2px solid black;
+  position: relative;
+  top: 30px;
+  left: 20px;
+}
+.contents
+{
+  float: left;
+  position: relative;
+  top: 50px;
+  left: 80px;
+  font-family: 'Poppins', sans-serif;
+}
+.name
+{
+  position: relative;
+  top: -10px;
+}
+.concern
+{
+  font-size: large;
+}
+.hig1
+{
+  float: left;
+}
+.hig2
+{
+  float: left;
+  margin-left: 30px;
+}
+.hig3
+{
+  position: relative;
+  top: 110px;
+  left: -352px;
+  /* width: 900px; */
+}
+.cart
+{
+  position: relative;
+  top: 190px;
+}
+.btn-cart
+{
+  width: 300px;
+  height: 40px;
+  font-size: 22px;
+  background-color: rgb(39, 39, 39);
+  color: white;
+   border-radius: 6px; 
+   top: -2px;
+   left: 20px;
+   position: relative;
+
+}
+.btn-cart:hover
+{
+  background-color: black;
+  border-color: black;
+  color: white;
+}
+.wishlist
+{
+  height: 40px;
+  width: 300px;
+  background-color: #fcaab6;
+   color: white; 
+   border: none; 
+   border-radius: 6px; 
+   /* margin-left: 5px; */
+    cursor: pointer;
+  font-size: 22px;
+}
+.wishlist:hover
+{
+  background-color: #f86c6b;
+}

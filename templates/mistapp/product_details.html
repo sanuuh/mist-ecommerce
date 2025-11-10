@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="{% static '\css\mistapp\product_details.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="header" style="margin-left: -8px;" >
+        <a href="{% url 'index' %}" class="index"><h1 class="headtxt1">MIST</h1></a>
+          <span style="top: -25px;position: relative;">
+          <a href="{% if user.is_authenticated %}{% url 'account_settings' %}{% else %}{% url 'login' %}{% endif %}" style="text-decoration: none;"><span class="user" id="shop" >  &#128100; </span></a>
+          <a href="{% url 'wishlist' %}" style="text-decoration: none;"><span class="wishlist" id="shop" style="color: red;">❤️ </span></a>
+          <a href="{% url 'cart' %}" style="text-decoration: none;"><span class="cart" id="shop">&#128722; </span></a>
+          <span class="order" id="shop">📦</span>
+          </span>
+            </div>
+            </header>
+            <div class="img">
+            <img src="{{product.image.url}}" alt="" class="image">
+        </div>
+        <div class="contents">
+            <span class="concern">{{product.concern}}</span>
+    <h1 class="name">{{product.name}}</h1>
+    <span>Highlights</span><br><br>
+    <div class="hig">
+    <div class="hig1">
+    <span>{{product.category}} Type</span><br>
+    <span>{{product.category_type}}</span><br><br>
+    <span>Concern</span><br>
+    <span>{{product.concern}} </span><br><br>
+</div>
+    <div class="hig2">
+    <span>Preference</span><br>
+    <span>{{product.speciality}}</span><br><br>
+</div>
+</div>
+<div class="hig3">
+<span>Description</span><br>
+<span>{{formatted_description|safe}}</span>
+</div>
+<div class="cart">
+      <a href="{% url 'add_to_wishlist' product.id %}">
+    <button class="wishlist">
+      ❤️ Add to Wishlist
+    </button>
+  </a>
+  <a href="{% url 'add_to_cart' product.id %}">
+    <button class="btn-cart">Add to cart</button>
+  </a>
+
+</div>
+
+</div>
+</body>
+</html>

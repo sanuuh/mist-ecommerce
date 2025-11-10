@@ -1,0 +1,118 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>mist</title>
+        <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Com[atible" content="ie=edge">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>  
+<link rel="stylesheet" href="C:\Users\hp\Downloads\bootstrap-5.2.3-dist\bootstrap-5.2.3-dist\css\bootstrap.min.css" media="all">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<!-- static link  -->
+<link rel="stylesheet" href="{% static 'css/mistapp/style.css' %}" class="rel href">
+</head>
+<body>
+
+  <!-- navbar -->
+
+<header>
+  <nav class="header">
+    <a href="{% url 'index' %}" class="a"><span class="head">MIST</span></a>
+    <span class="contents">
+      <a href="{% url 'index' %}" class="a">Home</a>
+      <a href="#about" class="a">About</a>
+      <a href="#products" class="a">Product</a>
+      <a href="#support" class="a">Support</a>
+    </span>
+  </nav>
+
+  <div class="header2">
+<a href="{% if user.is_authenticated %}{% url 'account_settings' %}{% else %}{% url 'login' %}{% endif %}"><span class="user" id="shop">  &#128100; </span></a>
+<a href="{% url 'wishlist' %}"><span class="wishlist" id="shop">&#10084; </span></a>
+<a href="{% url 'cart' %}"><span class="cart" id="shop">&#128722; </span></a>
+<span class="order" id="shop">📦</span>
+  </div>
+  <!-- searchbar -->
+
+  <div class="banner-wrapper">
+    <div class="floating-search">
+      <form action="" method="get">
+      <input type="text" class="search-bar" placeholder="Search for products..." name="search">
+    </form>
+    </div>
+  </div>
+
+  <!-- bannerimage -->
+  <div class="section">
+    <img src="{% static 'images/mistapp/indexbg.jpg!sw800' %}" alt="" class="indexbg">
+    <span class="imgtext">"Where every drop whispers care,<br> and beauty begins with a breath of Mist."</span>
+    <a href="{% if user.is_authenticated %}{% url 'index' %}{% else %}{% url 'login' %}{% endif %}"><button class="shop">Shop now</button></a>
+  </div>
+</header>
+
+  <!-- about -->
+
+  <div class="about" id="about">
+    <div class="aboutleft">
+      <h1 class="abouth1">About us</h1>
+      <p class="aboutp">
+        At Mist, we believe that beauty starts with self-care and self-love. Our mission is to provide <br>
+        skincare and cosmetic products that are not only effective but also gentle on your skin, leaving<br>
+        you with a radiant glow and a sense of confidence. We are dedicated to crafting premium, natural<br>
+        formulas that work in harmony with your skin, enhancing its beauty from the inside out.<br><br>
+        Our carefully curated collection of skincare and cosmetic essentials is designed to fit seamlessly<br>
+        into your daily routine, giving you a moment of relaxation and rejuvenation. Each product is infused<br>
+        with high-quality, cruelty-free ingredients that nourish and pamper your skin, making it feel as<br>
+        luxurious as it looks.<br><br>
+        Whether you're looking to refresh your skincare routine, discover new beauty essentials, or indulge<br>
+        in a self-care ritual, Mist is here to help you glow every day.
+      </p>
+    </div>
+    <div class="aboutright">
+    <image  src="{% static 'images/mistapp/about.jpg' %}" class="aboutimage"></image>
+    <div class="imagediv"></div>
+  </div>
+  <div class="ribbon-background">
+  </div>
+</div>
+
+<hr class="hr1">
+
+<div class="products" id="products">
+  <h1 class="producthead">Our Products</h1>
+{% for category in categories %}
+<a href="{% url 'subcategory' slug=category.slug %}" class="a">
+  <div class="card">
+    <img src="{{category.image.url}}" alt="" class="catimg">
+    <span class="producttext">{{category.name}}</span>
+    <span class="productprice">{{category.description}}</span>
+  </div>
+  {% endfor %}
+</div>
+</a>
+<hr class="hr2">
+
+<div class="support" id="support">
+  <h1 class="supporthead">Support</h1>
+  <p class="supporttext">
+    Need a little help? We're here for you.<br>
+At Mist, your satisfaction is our priority. Whether you have questions about our products, need help with your order, <br>
+or simply want to learn more about skincare and beauty routines, our support team is ready to assist you with care and kindness. <br>
+Reach out anytime—we’re just a message away.
+  </p>
+  <p class="maph">&#9993; support@mistbeauty.com 
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+     &#9742; +91 98765 43210</p>
+</div>
+
+<footer class="footer">
+<p class="foottext">@mist.com</p>
+</footer>
+
+</body>
+</html>
